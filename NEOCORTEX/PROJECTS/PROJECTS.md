@@ -27,8 +27,8 @@ The hub's Context states the project's scope; facts outside it stay out of the p
 - Project notes follow the KNOWLEDGE writing rules: verified facts, frontmatter, links and file names.
 - Information that fits none of the project's areas gets a new area, never the closest wrong one (`TEMPLATES.md` › Rules, when the brain has it): create the folder with its index, link it from the hub, and say so in one line.
 - Code projects: `/sdsi:core` (`CODING` RULE#1).
-- Names: the project folder is all lowercase, words joined with hyphens (`life-dashboard/`) in `NEOCORTEX/PROJECTS/`; note files inside are uppercase (`LIFE-DASHBOARD.md`). The list is this guide's `## Projects` section.
-- New project: when `NEOCORTEX/PROJECTS/TEMPLATES.md` exists, ask which template fits, read only its section, and name it on the hub's header line (`Template: technical`; none means default). Create `NEOCORTEX/PROJECTS/<name>/<NAME>.md` from the hub template below, tag it and its sub-notes `project/<name>`, and add a row to HUB. A note's parent is the note that lists it: the hub links up to HUB (`> Up: [[NEOCORTEX/PROJECTS/HUB|HUB]]`); sub-notes link up to the hub by full path (`[[NEOCORTEX/PROJECTS/<name>/<NOTE>|NOTE]]`).
+- Names: the project folder is all uppercase, words joined with hyphens (`LIFE-DASHBOARD/`) in `NEOCORTEX/PROJECTS/`; note files inside are uppercase (`LIFE-DASHBOARD.md`). The list is this guide's `## Projects` section.
+- New project: when `NEOCORTEX/PROJECTS/TEMPLATES.md` exists, ask which template fits, read only its section, and name it on the hub's header line (`Template: technical`; none means default). Create `NEOCORTEX/PROJECTS/<NAME>/<NAME>.md` from the hub template below, tag it and its sub-notes `project/<name>`, and add a row to HUB. A note's parent is the note that lists it: the hub links up to HUB (`> Up: [[NEOCORTEX/PROJECTS/HUB|HUB]]`); sub-notes link up to the hub by full path (`[[NEOCORTEX/PROJECTS/<NAME>/<NOTE>|NOTE]]`).
 - Done: set Status to done, move reusable lessons to KNOWLEDGE with "share", leave a pointer in the hub.
 
 ## Hub template

@@ -11,13 +11,27 @@ All notable changes, newest first. See `VERSION` for the current release.
 (none)
 
 ### Changed
+(none)
+
+### Bug/Issues/Fixes
+(none)
+
+## 🆕VERSION 0.1.10 📅 2026-12-05
+
+### Added or New Features
+(none)
+
+### Removed
+(none)
+
+### Changed
 - Brain reorganized: the ENVIRONMENT area (and its notes), PROMPTING response modes (CAVEMAN), PREFRONTAL holding only the person (PERSONA, SENSITIVE), compacted instructions.
 - `.gitignore`, `.gitattributes`, `.claude/`, the release scripts and `scripts/test_check_brain.py` restored after the reorganization deleted them; the ENVIRONMENT notes (the owner's machine and network) kept out of the public repo.
 
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.9 📅 2026-10-30
+## 🟨VERSION 0.1.9 📅 2026-10-30
 
 ### Added or New Features
 - Added `.mypy_cache/3.14/@plugins_snapshot.json` (1 lines) _(from the diff)_
@@ -30,7 +44,8 @@ All notable changes, newest first. See `VERSION` for the current release.
 (none)
 
 ### Changed
-(none)
+- Release chain switched on in this clone (`core.hooksPath`, commit template); `scripts/python/release.py` updated to the `sdsi` plugin 1.3.26 copy (a closed TODO item keeps its indented notes); the setup line is in `.claude/CLAUDE.md`.
+- SDSI upkeep (`.claude/rules/sdsi.md`) refreshed from the `sdsi` plugin 1.3.26; README says the ENVIRONMENT notes stay out of the repo.
 
 ### Bug/Issues/Fixes
 (none)

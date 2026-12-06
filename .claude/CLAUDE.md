@@ -9,3 +9,4 @@
 - Project type: other: Markdown second brain (Obsidian vault) with Python checker tooling
 - Upkeep: versioning
 - Deviation: brain notes (`CORTEX.md`, `NEOCORTEX/`, …) are the product, so `scripts/git/release.json` narrows docs-only commits to `README.md`, `.claude/CLAUDE.md`, `meta/*.md` and `docs/*`; a note change is a release.
+- Release hooks: `git config core.hooksPath scripts/git` and `git config commit.template scripts/git/commit-template`, once per clone; every commit on `main` then bumps `meta/VERSION` and promotes `meta/CHANGELOG.md`'s Unreleased notes.

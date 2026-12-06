@@ -117,7 +117,7 @@ Your harness needs to know where the vault lives. Pick one:
 ## Make it yours
 
 - CODING RULE#1 points to my own standards skill (`/sdsi:core`) and RULE#4 to the Graphify skill; swap in your own.
-- `.gitignore` keeps `.remember/`, all of `PREFRONTAL/` and `HIPPOCAMPUS/`, and the notes in `NEOCORTEX/KNOWLEDGE/` and `NEOCORTEX/PROJECTS/` out of the repo; only their guides are tracked, so a clone starts with none of them. Create your own: projects from the template in (NEOCORTEX/PROJECTS/PROJECTS.md) plus a `NEOCORTEX/PROJECTS/HUB.md` list, knowledge notes by the rules in (NEOCORTEX/KNOWLEDGE/KNOWLEDGE.md), and personal preferences through SYNAPSE into `PREFRONTAL/`.
+- `.gitignore` keeps `.remember/`, all of `PREFRONTAL/` and `HIPPOCAMPUS/`, and the notes in `NEOCORTEX/KNOWLEDGE/` and `NEOCORTEX/PROJECTS/`, and the owner's machine and environment notes (`NEOCORTEX/INSTRUCTIONS/ENVIRONMENT*`) out of the repo; only their guides are tracked, so a clone starts with none of them. Create your own: projects from the template in (NEOCORTEX/PROJECTS/PROJECTS.md) plus a `NEOCORTEX/PROJECTS/HUB.md` list, knowledge notes by the rules in (NEOCORTEX/KNOWLEDGE/KNOWLEDGE.md), and personal preferences through SYNAPSE into `PREFRONTAL/`.
 - Keep area files short (under ~80 lines). The brain stays cheap because each task loads little.
 - Conventions for writing notes (links, no hard wraps) live in (NEOCORTEX/INSTRUCTIONS/MECHANICS.md).
 
