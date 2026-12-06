@@ -11,12 +11,31 @@ All notable changes, newest first. See `VERSION` for the current release.
 (none)
 
 ### Changed
+- Brain reorganized: the ENVIRONMENT area (and its notes), PROMPTING response modes (CAVEMAN), PREFRONTAL holding only the person (PERSONA, SENSITIVE), compacted instructions.
+- `.gitignore`, `.gitattributes`, `.claude/`, the release scripts and `scripts/test_check_brain.py` restored after the reorganization deleted them; the ENVIRONMENT notes (the owner's machine and network) kept out of the public repo.
+
+### Bug/Issues/Fixes
+(none)
+
+## 🆕VERSION 0.1.9 📅 2026-10-30
+
+### Added or New Features
+- Added `.mypy_cache/3.14/@plugins_snapshot.json` (1 lines) _(from the diff)_
+- Added `.mypy_cache/3.14/check_brain.data.json` (1 lines) _(from the diff)_
+- Added `.mypy_cache/3.14/check_brain.meta.json` (1 lines) _(from the diff)_
+- Added `.mypy_cache/3.14/test_check_brain.data.json` (1 lines) _(from the diff)_
+- Added `.mypy_cache/3.14/test_check_brain.meta.json` (1 lines) _(from the diff)_
+
+### Removed
+(none)
+
+### Changed
 (none)
 
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.8 📅 2026-10-26
+## 🟧VERSION 0.1.8 📅 2026-10-26
 
 ### Added or New Features
 (none)

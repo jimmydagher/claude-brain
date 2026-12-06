@@ -28,6 +28,7 @@ Put on-image text in quotes, with font, size, color and placement. Settle the wo
 ## Diagrams
 - Mermaid in a fenced `mermaid` block; `flowchart TD` or `LR`; short IDs; 12 nodes max, split bigger ones.
 - Quote labels that contain symbols: `A["run()"]`. Never use lowercase `end` as an ID.
+- `/diagram-design` skill: run its working trail (HTML files, folders) outside the project. Save only the final diagram into the project's `docs/diagrams/`, delivered as PDF (export the HTML to PDF; don't leave the HTML as the deliverable), plus a PNG if useful.
 
 ## UI / web design
 - Start from product, audience and purpose. Before code, write a one-line plan for palette, type and layout, plus an ASCII wireframe.

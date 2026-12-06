@@ -25,7 +25,7 @@ tags:
 Next ID: HX0001
 
 ## Pending
-<!-- Format: - [ ] HX0001 · YYYY-MM-DD · → NEOCORTEX/<AREA>/FILE › Section or → PREFRONTAL/<AREA>/FILE#Section · proposed change · why · source (correction, preference, research; "(inferred)" when it's the AI's own conclusion) -->
+<!-- Format: - [ ] HX0001 · YYYY-MM-DD · → NEOCORTEX/<AREA>/FILE › Section or → PREFRONTAL/FILE#Section · proposed change · why · source (correction, preference, research; "(inferred)" when it's the AI's own conclusion) -->
 ```
 
 ## ENGRAM.md template
@@ -37,6 +37,6 @@ tags:
 > Trail of evaluated SYNAPSE entries, newest first: `[x]` committed, `[-]` rejected so it isn't proposed again. Search it; don't load it whole. Guide: [[HIPPOCAMPUS/HIPPOCAMPUS|HIPPOCAMPUS]] · Queue: [[HIPPOCAMPUS/SYNAPSE|SYNAPSE]] · Committed entries land in [[NEOCORTEX/NEOCORTEX|NEOCORTEX]] (personal ones in `PREFRONTAL`)
 
 ## Trail
-<!-- Committed: - [x] HX0001 · proposed YYYY-MM-DD · committed YYYY-MM-DD · landed in NEOCORTEX/<AREA>/FILE › Section or PREFRONTAL/<AREA>/FILE#Section · old → new -->
+<!-- Committed: - [x] HX0001 · proposed YYYY-MM-DD · committed YYYY-MM-DD · landed in NEOCORTEX/<AREA>/FILE › Section or PREFRONTAL/FILE#Section · old → new -->
 <!-- Rejected: - [-] HX0002 · proposed YYYY-MM-DD · rejected YYYY-MM-DD · summary · reason -->
 ```

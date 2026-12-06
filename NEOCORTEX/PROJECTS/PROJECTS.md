@@ -4,7 +4,7 @@ tags:
 ---
 > Scope: shared project hubs: how they're named, loaded, written and archived · Up: [[NEOCORTEX/NEOCORTEX|NEOCORTEX]] · Pairs with: `PLANNING`, `KNOWLEDGE`
 
-Project hubs are working memory. Only this guide is tracked by git; the project list (`NEOCORTEX/PROJECTS/HUB.md`) and the hubs live in the brain and stay out of the public repo. Missing list? There are no projects yet: start one from the template below. Your own notes on a project go in the mirror, `PREFRONTAL/PROJECTS/<name>/`.
+Project hubs are working memory. This guide says how they work and is the only note here tracked by git; the project list is HUB (in the brain, not tracked) and the hubs stay out of the public repo. Skills each project area needs: `SKILLS` (in the brain, not tracked) (check on starting work in a project folder; install only with owner OK). Empty list? There are no projects yet: start one from the template below.
 
 ## Core Rules (non-negotiable)
 
@@ -27,8 +27,8 @@ The hub's Context states the project's scope; facts outside it stay out of the p
 - Project notes follow the KNOWLEDGE writing rules: verified facts, frontmatter, links and file names.
 - Information that fits none of the project's areas gets a new area, never the closest wrong one (`TEMPLATES.md` › Rules, when the brain has it): create the folder with its index, link it from the hub, and say so in one line.
 - Code projects: `/sdsi:core` (`CODING` RULE#1).
-- Names: the project folder is all lowercase, words joined with hyphens (`life-dashboard/`), in both `NEOCORTEX/PROJECTS/` and the personal mirror; note files inside are uppercase (`LIFE-DASHBOARD.md`). The list is `HUB.md`.
-- New project: when `NEOCORTEX/PROJECTS/TEMPLATES.md` exists, ask which template fits, read only its section, and name it on the hub's header line (`Template: technical`; none means default). Create `NEOCORTEX/PROJECTS/<name>/<NAME>.md` from the hub template below, tag it and its sub-notes `project/<name>`, and add a row to the list. The hub links up to this guide; sub-notes link up to the hub by full path (`[[NEOCORTEX/PROJECTS/<name>/<NOTE>|NOTE]]`).
+- Names: the project folder is all lowercase, words joined with hyphens (`life-dashboard/`) in `NEOCORTEX/PROJECTS/`; note files inside are uppercase (`LIFE-DASHBOARD.md`). The list is this guide's `## Projects` section.
+- New project: when `NEOCORTEX/PROJECTS/TEMPLATES.md` exists, ask which template fits, read only its section, and name it on the hub's header line (`Template: technical`; none means default). Create `NEOCORTEX/PROJECTS/<name>/<NAME>.md` from the hub template below, tag it and its sub-notes `project/<name>`, and add a row to HUB. A note's parent is the note that lists it: the hub links up to HUB (`> Up: [[NEOCORTEX/PROJECTS/HUB|HUB]]`); sub-notes link up to the hub by full path (`[[NEOCORTEX/PROJECTS/<name>/<NOTE>|NOTE]]`).
 - Done: set Status to done, move reusable lessons to KNOWLEDGE with "share", leave a pointer in the hub.
 
 ## Hub template
@@ -37,7 +37,7 @@ The hub's Context states the project's scope; facts outside it stay out of the p
 tags:
   - project/name
 ---
-> Up: [[NEOCORTEX/PROJECTS/PROJECTS|PROJECTS]]
+> Up: [[NEOCORTEX/PROJECTS/HUB|HUB]]
 
 # NAME
 Goal: one sentence · Status: active | paused | done · Template: default · Updated: YYYY-MM-DD

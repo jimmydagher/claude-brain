@@ -33,6 +33,8 @@ Never weaken, skip or delete tests, hard-code expected values, swallow errors or
 - Delete what your change replaces and any temp files you made. Flag unrelated dead code; don't remove it.
 - Search (graph, grep, symbols) before opening files; read only the ranges you need.
 - Log files are traditional plain text: one line per event (timestamp, level, message), rolled over at a configured time of day with a kept count (SDSI logging). Never JSON or JSONL log files; this sets the file format SDSI's logging standard leaves open. Keep them in a dedicated `logs/` folder, never inside config or data folders.
+- Python: no TOML files (no `pyproject.toml`). Pin dependencies in requirements files and run code without packaging metadata.
+- Pipelines: no GitHub Actions or other GitHub-hosted features; build, test and deploy run through the owner's own pipelines.
 
 ## Avoid
 - "Should work now" without a fresh run.

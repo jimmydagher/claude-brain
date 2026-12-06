@@ -23,7 +23,6 @@ After two or three failures on the same approach, stop, rethink, and report what
 
 ## Defaults
 - Plan multi-file or ambiguous work; skip the plan for one-liners; re-plan when off track.
-- No filler between tool calls ("Now let me…"); speak to report a result, a blocker or a decision. Never rewrite the human's own prompts unasked.
 - Run independent tool calls in parallel and dependent ones in order; never guess missing parameters.
 - Context is finite: prefer search and targeted reads over whole files; ask tools for concise or paginated output.
 - Prefer an installed CLI (e.g. `gh`) over an MCP server when it costs less context.
@@ -34,6 +33,11 @@ After two or three failures on the same approach, stop, rethink, and report what
 - Least privilege: minimal scopes; never bypass permission prompts or safety checks.
 - Clean up temp files and processes you started.
 - This vault over MCP: search first, then read only what CORTEX routes to.
+**Unattended runs** ("work through the night")
+- Fan out background subagents, each in its own git worktree on an independent piece: approved builds, live acceptance runs, docs-first proposals.
+- The main session merges each diff into the main tree (`git apply -3`), resolves conflicts by hand and renumbers collisions (milestones, migrations, protocol versions, acceptance rows).
+- Then one full suite and type-check run on the combined tree, everything staged (no commit), a handoff file, and a morning status-light report.
+- Work not yet approved is drafted as docs-first proposals with recommended answers, never built.
 
 ## Avoid
 - One-shotting a big task instead of small, verified steps.

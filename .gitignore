@@ -31,3 +31,7 @@ NEOCORTEX/PROJECTS/*
 # In-transit proposals and their trail: only the HIPPOCAMPUS guide is shared
 HIPPOCAMPUS/*
 !HIPPOCAMPUS/HIPPOCAMPUS.md
+
+# The owner's machine and environment (LAN addresses, users, paths, service addresses): in the brain, never in the public repo
+NEOCORTEX/INSTRUCTIONS/ENVIRONMENT.md
+NEOCORTEX/INSTRUCTIONS/ENVIRONMENT/
