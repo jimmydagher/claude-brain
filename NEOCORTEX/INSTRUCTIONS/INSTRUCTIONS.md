@@ -34,7 +34,7 @@ Knowledge and projects not areas: their guides sit next to this index under NEOC
 | | Task (Memory) | Load when task is about… | Go To |
 | --- | --- | --- | --- |
 | 💻 | Code \| technical | writing, fixing, debugging, refactoring code and scripts | [[NEOCORTEX/INSTRUCTIONS/CODING\|CODING]] |
-| 🐳 | Environment \| deploy | PC, NAS, Docker, repo layout, deploying, sandboxes | [[NEOCORTEX/INSTRUCTIONS/ENVIRONMENT\|ENVIRONMENT]] |
+| 🐳 | Environment \| deploy | PC, NAS, Docker, repo layout, deploying, sandboxes | `ENVIRONMENT` (personal) |
 | 🤖 | Agents \| tools \| MCP | multi-step autonomous work, tool use, subagents, MCP | [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT\|AUTOPILOT]] |
 | 🛡️ | Security \| safety | secrets, permissions, destructive actions, untrusted input | [[NEOCORTEX/INSTRUCTIONS/SECURITY\|SECURITY]] |
 | 📊 | Data \| analysis | datasets, SQL, metrics, statistics, spreadsheets | [[NEOCORTEX/INSTRUCTIONS/ANALYTICS\|ANALYTICS]] |

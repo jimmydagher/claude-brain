@@ -94,7 +94,8 @@ TODO_REF_RE = re.compile(r"TODO #(\d+)")
 OPEN_TODO_RE = r"^- \[ \] #{number} (.*)$"
 DONE_TODO_RE = r"^- \[x\] #{number} "
 # The indented note lines under an item's title line; they travel with it when it closes.
-NOTE_LINES_RE = re.compile(r"(?:[ \t]+\S.*\n?)+")
+# Blank lines between two indented lines belong to the notes (TODO #23).
+NOTE_LINES_RE = re.compile(r"(?:[ \t]+\S.*\n?|(?:[ \t]*\n)+(?=[ \t]+\S))+")
 JSON_VERSION_RE = re.compile(r'("version"\s*:\s*")[^"]*(")')
 TODO_ITEM_RE = re.compile(r"^- \[( |x)\] #(\d+) (.*)$", re.M)
 

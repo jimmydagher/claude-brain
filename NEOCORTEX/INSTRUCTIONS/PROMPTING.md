@@ -31,12 +31,6 @@ Try 3+ realistic prompts with and without the instruction; refine from what actu
 - Brain area files: `tags` property (family, see [[NEOCORTEX/INSTRUCTIONS/MECHANICS|MECHANICS]]) → Scope line → Core Rules → Defaults → Avoid → Output.
 - Skills: `name` up to 64 chars, lowercase with hyphens; `description` up to 1,024 chars; steps first, reference after.
 
-## Response modes
-- Trigger: the human says `respond caveman`, `respond normal`, `respond no-slop` and so on (`respond <mode>`). The mode applies from that reply until another `respond <mode>`; `respond normal` clears it. A new session starts in normal.
-- A mode is one note named after it in uppercase, `NEOCORTEX/INSTRUCTIONS/PROMPTING/<MODE>.md`; open it once when first asked for, and follow it for every reply to the human. It changes the style of replies only; Core Rules, the Always-on Rules and the Response Output Style still apply, and a mode never relaxes a security or irreversible-action warning.
-- Modes: [[NEOCORTEX/INSTRUCTIONS/PROMPTING/CAVEMAN|CAVEMAN]]. Normal means no mode note: the Always-on Rules alone.
-- To add a mode, create its note with the same shape as CAVEMAN and list it here.
-
 ## Avoid
 - Vague names or descriptions ("helper", "helps with documents").
 - Explaining what the model already knows.

@@ -16,7 +16,21 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.10 📅 2026-12-05
+## 🆕VERSION 0.1.11 📅 2026-12-07
+
+### Added or New Features
+(none)
+
+### Removed
+(none)
+
+### Changed
+(none)
+
+### Bug/Issues/Fixes
+- `scripts/python/release.py` synced with SDSI's copy: closing a TODO item now moves its indented notes (blank lines between them included) to Done with it, instead of leaving them behind under the previous open item.
+
+## 🟩VERSION 0.1.10 📅 2026-12-05
 
 ### Added or New Features
 (none)
