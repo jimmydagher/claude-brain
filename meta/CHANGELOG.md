@@ -16,7 +16,21 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.12 📅 2026-12-08
+## 🆕VERSION 0.1.13 📅 2026-12-09
+
+### Added or New Features
+(none)
+
+### Removed
+(none)
+
+### Changed
+- Edited `NEOCORTEX/INSTRUCTIONS/AUTOPILOT.md` (+38 −35 lines) _(from the diff)_
+
+### Bug/Issues/Fixes
+(none)
+
+## 🟪VERSION 0.1.12 📅 2026-12-08
 
 ### Added or New Features
 - Added `NEOCORTEX/INSTRUCTIONS/BRAINSTORM.md` (34 lines) _(from the diff)_
