@@ -1,4 +1,5 @@
 ---
+kind: instruction
 tags:
   - memory/technical
 ---

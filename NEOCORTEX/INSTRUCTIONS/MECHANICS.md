@@ -1,4 +1,5 @@
 ---
+kind: instruction
 tags:
   - memory/core
 compacted: 2026-12-04
@@ -38,6 +39,16 @@ One paragraph or list item = one line, however long. Editor soft-wraps; never in
 - YAML frontmatter only at very top; HTML only for comments (`<!-- -->`).
 - Fact that stops being true on known day ends with `[expires:: YYYY-MM-DD]`. Whole expiring note: `expires: YYYY-MM-DD` in frontmatter. Day passed: Cortex flags fact wherever read; don't rely on it, propose update or removal.
 - Script-written Markdown file (e.g. CHANGELOG rendered by release script) takes format from script: fix generator, never hand-edit output, or next run undoes edit.
+
+## Note kinds
+Every note has `kind` property: what type of data it holds, so it's stored and obeyed correctly. Sort a new entry in this order:
+1. Not an order (a fact, description, status)? → `knowledge`. Looked up, never obeyed.
+2. Order true only because owner wants it (another competent user could want opposite)? → `preference`. Lives in `PREFRONTAL/PREFERENCES`.
+3. Order correct for any competent user? → `instruction`. Lives in an INSTRUCTIONS area.
+4. Triggered, reusable multi-step procedure (trigger, steps, done-check), loaded only when invoked? → `skill`. How skills are used, found, installed: INSTRUCTIONS `SKILLS`.
+- `project`: project hubs and sub-notes (state, decisions). `system`: brain plumbing (HIPPOCAMPUS, README). `agent` reserved (skill + role + tool scope + own context), not used yet.
+- Mixed note: tag by main purpose, add `split` to `kind` list (e.g. `kind: [instruction, split]`) until split.
+- An instruction may point to a preference (area rule: "use owner's preferred skills, see PREFERENCES#<AREA>"); never copy preference text into an instruction.
 
 ## Tags
 - Every brain note starts with `tags` property (YAML list); graph colors come from it (`.obsidian/graph.json`).

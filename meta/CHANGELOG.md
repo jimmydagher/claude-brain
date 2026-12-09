@@ -16,7 +16,30 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.11 📅 2026-12-07
+## 🆕VERSION 0.1.12 📅 2026-12-08
+
+### Added or New Features
+- Added `NEOCORTEX/INSTRUCTIONS/BRAINSTORM.md` (34 lines) _(from the diff)_
+
+### Removed
+(none)
+
+### Changed
+- Edited `CORTEX.md` (+3 −57 lines) _(from the diff)_
+- Edited `HIPPOCAMPUS/HIPPOCAMPUS.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/ANALYTICS.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/ASSISTANT.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/AUTOPILOT.md` (+25 −12 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/BUSINESS.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/CODING.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/INSTRUCTIONS.md` (+5 −2 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/LANGUAGE.md` (+1 −0 lines) _(from the diff)_
+- … and 16 more file(s) _(from the diff)_
+
+### Bug/Issues/Fixes
+(none)
+
+## 🟦VERSION 0.1.11 📅 2026-12-07
 
 ### Added or New Features
 (none)

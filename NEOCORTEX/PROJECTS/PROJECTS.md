@@ -1,10 +1,11 @@
 ---
+kind: instruction
 tags:
   - project
 ---
 > Scope: shared project hubs: how they're named, loaded, written and archived · Up: [[NEOCORTEX/NEOCORTEX|NEOCORTEX]] · Pairs with: `PLANNING`, `KNOWLEDGE`
 
-Project hubs are working memory. This guide says how they work and is the only note here tracked by git; the project list is HUB (in the brain, not tracked) and the hubs stay out of the public repo. Skills each project area needs: `SKILLS` (in the brain, not tracked) (check on starting work in a project folder; install only with owner OK). Empty list? There are no projects yet: start one from the template below.
+Project hubs are working memory. This guide says how they work and is the only note here tracked by git; the project list is HUB (in the brain, not tracked) and the hubs stay out of the public repo. Skills: each hub's `## Skills` names activity kits per area; skill catalog is owner preference (personal `PREFERENCES/SKILL-CATALOG`), usage rules in INSTRUCTIONS `SKILLS` (check on starting work in a project folder; install only with owner OK). Empty list? There are no projects yet: start one from the template below.
 
 ## Core Rules (non-negotiable)
 
@@ -44,6 +45,9 @@ Goal: one sentence · Status: active | paused | done · Template: default · Upd
 
 ## Now
 Where things stand and the next step (8 lines max; rewritten on "wrap up").
+
+## Skills
+- Area (folder): KIT, KIT → catalog `PREFERENCES/SKILL-CATALOG`
 
 ## Context
 Who it's for, scope, constraints, stack.

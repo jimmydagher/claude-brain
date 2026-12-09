@@ -1,4 +1,5 @@
 ---
+kind: system
 tags:
   - hippocampus
 ---

@@ -1,4 +1,5 @@
 ---
+kind: instruction
 tags:
   - persona
 ---
@@ -9,7 +10,8 @@ Everything here except this guide is personal and untracked by git; a fresh clon
 ## Layout
 PREFRONTAL holds the person and everything personal to them (RULE#2). Generic content (instructions, knowledge, projects anyone could use) lives in NEOCORTEX.
 
-- `PREFRONTAL/PERSONA.md`: background, history, preferences and how to work with them. `## Always` loads with CORTEX every session (keep it very short); every other `##` section is named like an area (`## ASSISTANT`) and loads with it. A topic that outgrows it, a hobby say, becomes a child note, `PREFRONTAL/PERSONA/<TOPIC>.md`, linking up to PERSONA.
+- `PREFRONTAL/PERSONA.md`: who the owner is: background, history, likes (`kind: knowledge`). `## Always` loads with CORTEX every session (keep it very short); every other `##` section is named like an area (`## ASSISTANT`) and loads with it. A topic that outgrows it, a hobby say, becomes a child note, `PREFRONTAL/PERSONA/<TOPIC>.md`, linking up to PERSONA.
+- `PREFRONTAL/PREFERENCES/PREFERENCES.md`: how the owner wants Claude to work (`kind: preference`). Same section scheme: `## Always` every session, `## <AREA>` with that area. Child notes per topic (e.g. `PREFERENCES/SKILL-CATALOG.md`). `load` reads it with PERSONA.
 - `PREFRONTAL/SENSITIVE.md`: finances, health and private memories, one `##` section per topic.
 - `PREFRONTAL/<AREA>.md`: an area whose content is the owner's own setup (their PC, NAS, network, domains, accounts), e.g. `ENVIRONMENT`; children under `PREFRONTAL/<AREA>/`. Same shape as an INSTRUCTIONS area but tagged `persona`, like every PREFRONTAL note; routed from the instructions index by name, without a link (RULE#4).
 
@@ -28,7 +30,8 @@ Write to SENSITIVE only when the brain allows sensitive data, and only after the
 No tracked file links to a personal file, names a personal topic or quotes a personal entry.
 
 ## Where a fact goes
-1. About the person (who they are, history, likes, how to work with them): `PERSONA`, or a child note under it.
+1. About the person (who they are, history, likes): `PERSONA`, or a child note under it.
+1b. How the person wants Claude to work (format, tone, tools, skills they want): `PREFERENCES`, `## Always` or the area's section.
 2. Finances, health, private memories: `SENSITIVE`, after the owner confirms.
 3. The owner's own setup (machines, network, domains, accounts): its PREFRONTAL area note, e.g. `ENVIRONMENT`.
 4. Anything generic: NEOCORTEX. A rule goes to an INSTRUCTIONS area, a fact worth looking up to KNOWLEDGE, project state to the hub.

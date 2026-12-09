@@ -1,4 +1,5 @@
 ---
+kind: instruction
 tags:
   - memory/core
 compacted: 2026-12-04
@@ -27,7 +28,8 @@ Knowledge and projects not areas: their guides sit next to this index under NEOC
 ### Core lobe
 | | Task (Memory) | Load when task is about… | Go To |
 | --- | --- | --- | --- |
-| 🧩 | Prompts \| skills | prompts, skills, agents, CLAUDE.md, rules for this brain | [[NEOCORTEX/INSTRUCTIONS/PROMPTING\|PROMPTING]] |
+| 🧩 | Prompts | writing prompts, skills, agents, CLAUDE.md, rules for this brain | [[NEOCORTEX/INSTRUCTIONS/PROMPTING\|PROMPTING]] |
+| 🧰 | Skills | which skills a task needs; finding, installing, loading skills | [[NEOCORTEX/INSTRUCTIONS/SKILLS\|SKILLS]] |
 | 🔧 | Mechanics \| Markdown | writing any .md file; how brain loads, caches, reloads | [[NEOCORTEX/INSTRUCTIONS/MECHANICS\|MECHANICS]] |
 
 ### Technical lobe
@@ -35,13 +37,14 @@ Knowledge and projects not areas: their guides sit next to this index under NEOC
 | --- | --- | --- | --- |
 | 💻 | Code \| technical | writing, fixing, debugging, refactoring code and scripts | [[NEOCORTEX/INSTRUCTIONS/CODING\|CODING]] |
 | 🐳 | Environment \| deploy | PC, NAS, Docker, repo layout, deploying, sandboxes | `ENVIRONMENT` (personal) |
-| 🤖 | Agents \| tools \| MCP | multi-step autonomous work, tool use, subagents, MCP | [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT\|AUTOPILOT]] |
+| 🤖 | Autopilot \| agents \| MCP | "autopilot", "auto mode", hands-free multi-step work (mostly coding), subagents, tool use, MCP | [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT\|AUTOPILOT]] |
 | 🛡️ | Security \| safety | secrets, permissions, destructive actions, untrusted input | [[NEOCORTEX/INSTRUCTIONS/SECURITY\|SECURITY]] |
 | 📊 | Data \| analysis | datasets, SQL, metrics, statistics, spreadsheets | [[NEOCORTEX/INSTRUCTIONS/ANALYTICS\|ANALYTICS]] |
 
 ### Thinking lobe
 | | Task (Memory) | Load when task is about… | Go To |
 | --- | --- | --- | --- |
+| 💭 | Brainstorm | "brainstorm", "brainstorm mode": shaping idea or plan before building; no building while on | [[NEOCORTEX/INSTRUCTIONS/BRAINSTORM\|BRAINSTORM]] |
 | 🧠 | Thinking \| decisions | choosing between options, trade-offs, "should I…" | [[NEOCORTEX/INSTRUCTIONS/THINKING\|THINKING]] |
 | 📋 | Planning \| projects | goals into briefs, specs, roadmaps, task lists | [[NEOCORTEX/INSTRUCTIONS/PLANNING\|PLANNING]] |
 | 🔎 | Research \| investigation | finding, verifying, comparing information and sources | [[NEOCORTEX/INSTRUCTIONS/RESEARCH\|RESEARCH]] |
