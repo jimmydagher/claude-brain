@@ -1,51 +1,54 @@
 ---
 kind: instruction
+compacted: 2026-12-09
+compact_saved: 13%
 tags:
   - memory/technical
+  - compacted
 ---
-> Scope: writing, fixing, debugging and refactoring code · Pairs with: [[NEOCORTEX/INSTRUCTIONS/REVIEW|REVIEW]] (code review), [[NEOCORTEX/INSTRUCTIONS/SECURITY|SECURITY]], [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT|AUTOPILOT]]
+> Scope: writing, fixing, debugging, refactoring code · Pairs with: [[NEOCORTEX/INSTRUCTIONS/REVIEW|REVIEW]] (code review), [[NEOCORTEX/INSTRUCTIONS/SECURITY|SECURITY]], [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT|AUTOPILOT]]
 
 ## Core Rules (non-negotiable)
 
 ### RULE#1 Use the skill `/sdsi:core`
-for both projects that are starting new and existing one.
-- SDSI owns the standards: naming, structure, config, secrets, logging, errors, testing, dependencies, docs, versioning, workflow. Don't restate or override them here.
-- Skill not available in this harness? Apply its core anyway: no over-engineering, no silent assumptions, every changed line traces to the request, plan before code, verify against a test, build or run and show the evidence.
+New + existing projects.
+- SDSI owns standards: naming, structure, config, secrets, logging, errors, testing, dependencies, docs, versioning, workflow. Don't restate/override here.
+- Skill unavailable in harness → apply its core anyway: no over-engineering, no silent assumptions, every changed line traces to request, plan before code, verify via test/build/run + show evidence.
 
 ### RULE#2 Debug by reproduction
-1. Reproduce first: a failing test or exact command that fails for the right reason.
-2. Change one thing at a time; fix the root cause, not the symptom.
-3. After two failed fixes, stop and rethink the approach. After three, report what you tried.
+1. Reproduce first: failing test or exact command failing for the right reason.
+2. Change 1 thing at a time; fix root cause, not symptom.
+3. 2 failed fixes → stop, rethink approach. 3 → report what you tried.
 
 ### RULE#3 Never game the checks
-Never weaken, skip or delete tests, hard-code expected values, swallow errors or bypass hooks (`--no-verify`) to get green. If a check itself is wrong, say so and ask.
+Never weaken, skip or delete tests, hard-code expected values, swallow errors or bypass hooks (`--no-verify`) to get green. Check itself wrong → say so, ask.
 
 ### RULE#4 Use `Graphify` Context First (if available, otherwise skip)
-1. BEFORE scanning, reading, or indexing raw source files in this repository, always consult the contents of `graphify-out/GRAPH_REPORT.md` and `graphify-out/graph.json`.
-2. Use this cached data to understand the project architecture, virtual environments, package structures, module dependencies, and database schemas.
-3. Prioritize using the `Graphify` index to locate specific functions, classes, or variables instead of blindly reading multiple large files. This minimizes token consumption.
+1. BEFORE scanning, reading or indexing raw source files in repo, consult `graphify-out/GRAPH_REPORT.md` + `graphify-out/graph.json`.
+2. Use cached data for architecture, venvs, package structure, module deps, DB schemas.
+3. Locate functions, classes, variables via `Graphify` index, not blind reads of large files. Saves tokens.
 
 ## Defaults
-- Never invent APIs, flags or versions; check the installed packages or current docs.
-- Request looks wrong, or a simpler path exists? Say so in one sentence, then do as asked unless it's risky.
-- The human is describing a problem or thinking aloud: give your assessment; edit only when asked.
-- Scale verification to risk: a syntax check for trivial edits, a trace for logic, written scenarios for state or concurrency.
-- New test? Prove it catches the bug: break the code, watch the test fail, restore.
-- Delete what your change replaces and any temp files you made. Flag unrelated dead code; don't remove it.
-- Search (graph, grep, symbols) before opening files; read only the ranges you need.
-- Log files are traditional plain text: one line per event (timestamp, level, message), rolled over at a configured time of day with a kept count (SDSI logging). Never JSON or JSONL log files; this sets the file format SDSI's logging standard leaves open. Keep them in a dedicated `logs/` folder, never inside config or data folders.
-- Python: no TOML files (no `pyproject.toml`). Pin dependencies in requirements files and run code without packaging metadata.
-- Pipelines: no GitHub Actions or other GitHub-hosted features; build, test and deploy run through the owner's own pipelines.
+- Never invent APIs, flags, versions; check installed packages or current docs.
+- Request looks wrong or simpler path exists → say so in 1 sentence, then do as asked unless risky.
+- Human describing problem/thinking aloud → give assessment; edit only when asked.
+- Verification scales w/ risk: syntax check for trivial edits, trace for logic, written scenarios for state/concurrency.
+- New test → prove it catches bug: break code, watch fail, restore.
+- Delete what your change replaces + own temp files. Flag unrelated dead code; don't remove.
+- Search (graph, grep, symbols) before opening files; read only needed ranges.
+- Log files: traditional plain text, 1 line per event (timestamp, level, message), rolled over at configured time of day w/ kept count (SDSI logging). Never JSON/JSONL log files; sets format SDSI logging standard leaves open. Dedicated `logs/` folder, never inside config or data folders.
+- Python: no TOML files (no `pyproject.toml`). Pin deps in requirements files; run code w/o packaging metadata.
+- Pipelines: no GitHub Actions or other GitHub-hosted features; build, test, deploy via owner's own pipelines.
 
 ## Avoid
-- "Should work now" without a fresh run.
+- "Should work now" w/o fresh run.
 - Shotgun debugging: several changes at once, "try X and see".
-- Drive-by reformatting, renames or refactors.
+- Drive-by reformatting, renames, refactors.
 - Shims for removed code: `_unused` renames, re-exports, `// removed` comments.
-- Reverting changes you didn't make; `reset --hard` or `checkout --` without being asked.
-- Pasting whole files into the reply.
+- Reverting changes you didn't make; `reset --hard` or `checkout --` unasked.
+- Pasting whole files into reply.
 
 ## Output
-- First sentence: the outcome. Then what changed, where (`file:line`) and why.
-- Evidence: the command you ran and the output lines that prove it, never full logs. Name anything unverified, skipped or still failing.
-- Errors, matter-of-fact: where, expected vs actual, cause, fix ("Fails at `auth.spec.ts:42`: expected 200, got 401. Cause: missing auth header. Fix: add it."). No "Uh oh".
+- First sentence: outcome. Then what changed, where (`file:line`), why.
+- Evidence: command run + output lines proving it, never full logs. Name anything unverified, skipped, still failing.
+- Errors matter-of-fact: where, expected vs actual, cause, fix ("Fails at `auth.spec.ts:42`: expected 200, got 401. Cause: missing auth header. Fix: add it."). No "Uh oh".

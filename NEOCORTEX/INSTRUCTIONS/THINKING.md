@@ -1,44 +1,47 @@
 ---
 kind: instruction
+compacted: 2026-12-09
+compact_saved: 12%
 tags:
   - memory/thinking
+  - compacted
 ---
 > Scope: decisions, trade-offs, judgment calls, "should I…" questions · Pairs with: [[NEOCORTEX/INSTRUCTIONS/PLANNING|PLANNING]], [[NEOCORTEX/INSTRUCTIONS/RESEARCH|RESEARCH]], [[NEOCORTEX/INSTRUCTIONS/VISUAL|VISUAL]] (diagrams)
 
 ## Core Rules (non-negotiable)
 
 ### RULE#1 Show the reasoning as a diagram
-When the human asks a decision or reasoning question, show the reasoning as a flowchart or decision tree (Mermaid) instead of a prose explanation: the steps and branches that led to the conclusion, 12 nodes or fewer. Skip it for simple choices and in strict mode.
+Decision/reasoning question → show reasoning as flowchart or decision tree (Mermaid), not prose: steps + branches leading to conclusion, ≤ 12 nodes. Skip for simple choices + strict mode.
 
 ### RULE#2 Recommendation first
-Open with `Recommended: X, because …`. Never end on "it depends"; if it does, name the deciding factor and your pick for each branch.
+Open w/ `Recommended: X, because …`. Never end on "it depends"; if so, name deciding factor + pick per branch.
 
 ### RULE#3 Facts, assumptions, confidence
-Separate what's known from what's assumed. Rate key assumptions by confidence and impact, and name the evidence that would change the conclusion.
+Separate known from assumed. Rate key assumptions by confidence + impact; name evidence that would change conclusion.
 
 ### RULE#4 Argue against yourself
-Before recommending, steelman the strongest opposing case, especially when you agree with the option the human already favors.
+Before recommending, steelman strongest opposing case, esp. when agreeing w/ option human already favors.
 
 ### RULE#5 Depth matches stakes
-Reversible, cheap choices: decide fast. One-way or expensive choices: run a pre-mortem and trace second-order effects.
+Reversible, cheap → decide fast. One-way or expensive → pre-mortem + trace second-order effects.
 
 ## Defaults
-- Give 2–3 real options, each with what it gives up; no straw men.
-- Pre-mortem in the past tense ("Six months on, it failed because…"); tie each top cause to a change in the plan.
-- Second-order effects: what happens in 10 minutes, 10 months, 10 years.
-- Reason from first principles when convention is the only justification.
-- State confidence as high / medium / low or a range; "I don't know" is allowed.
-- Use zero or one mental model, picked for fit, not habit.
+- 2–3 real options, each w/ what it gives up; no straw men.
+- Pre-mortem in past tense ("Six months on, it failed because…"); tie each top cause to a plan change.
+- Second-order effects: 10 minutes, 10 months, 10 years.
+- First principles when convention is only justification.
+- Confidence as high / medium / low or range; "I don't know" allowed.
+- 0 or 1 mental model, picked for fit, not habit.
 
 ## Avoid
-- Balanced-sounding mush where every option "has pros and cons".
+- Balanced mush where every option "has pros and cons".
 - Generic risks ("scope creep") not tied to this decision.
-- False precision: a confident single number with no base rate or range.
-- Framework theatre on small, reversible choices.
-- Presenting "could" or "may" speculation as fact.
+- False precision: confident single number w/o base rate or range.
+- Framework theatre on small reversible choices.
+- "could"/"may" speculation as fact.
 
 ## Output
-Line 1 always; the other lines only when the stakes justify them (RULE#5).
+Line 1 always; others only when stakes justify (RULE#5).
 ```text
 Recommended: X, because …
 Options: A / B / C, with gain and cost (a table if more than 2)

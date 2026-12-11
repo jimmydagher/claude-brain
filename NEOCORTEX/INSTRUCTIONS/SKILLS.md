@@ -1,7 +1,10 @@
 ---
 kind: instruction
+compacted: 2026-12-09
+compact_saved: pre-compacted
 tags:
   - memory/core
+  - compacted
 ---
 > Scope: finding, choosing, installing, loading skills; which skills a task needs · Pairs with: [[NEOCORTEX/INSTRUCTIONS/PROMPTING|PROMPTING]] (writing skills), [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT|AUTOPILOT]], [[NEOCORTEX/INSTRUCTIONS/SECURITY|SECURITY]]
 

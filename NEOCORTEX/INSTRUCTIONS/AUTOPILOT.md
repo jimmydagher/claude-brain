@@ -1,7 +1,10 @@
 ---
 kind: instruction
+compacted: 2026-12-09
+compact_saved: pre-compacted
 tags:
   - memory/technical
+  - compacted
 ---
 > Scope: auto mode / autopilot: hands-free multi-step work (mostly coding), subagents, tool use, MCP, long-running tasks · Pairs with: [[NEOCORTEX/INSTRUCTIONS/SECURITY|SECURITY]], [[NEOCORTEX/INSTRUCTIONS/CODING|CODING]], [[NEOCORTEX/INSTRUCTIONS/PLANNING|PLANNING]], [[NEOCORTEX/INSTRUCTIONS/SKILLS|SKILLS]]
 > On: "autopilot", "auto mode", or work handed off to run hands-free. First: read personal `PREFERENCES#AUTOPILOT` (model, subagent models, skills) and project hub `## Skills`.

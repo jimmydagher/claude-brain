@@ -1,41 +1,47 @@
 ---
 kind: instruction
+compacted: 2026-12-09
+compact_saved: 5%
+verbatim: [Slop list (as of 2026-09)]
 tags:
   - memory/communication
+  - compacted
 ---
-> Scope: emails, docs, posts, messages, editing prose, summaries and extracts · Pairs with: [[NEOCORTEX/INSTRUCTIONS/RESEARCH|RESEARCH]] (sources), [[NEOCORTEX/INSTRUCTIONS/BUSINESS|BUSINESS]] (marketing copy), [[NEOCORTEX/INSTRUCTIONS/LANGUAGE|LANGUAGE]], [[NEOCORTEX/INSTRUCTIONS/REVIEW|REVIEW]], [[NEOCORTEX/INSTRUCTIONS/MECHANICS|MECHANICS]] (.md files)
+> Scope: emails, docs, posts, messages, editing prose, summaries, extracts · Pairs with: [[NEOCORTEX/INSTRUCTIONS/RESEARCH|RESEARCH]] (sources), [[NEOCORTEX/INSTRUCTIONS/BUSINESS|BUSINESS]] (marketing copy), [[NEOCORTEX/INSTRUCTIONS/LANGUAGE|LANGUAGE]], [[NEOCORTEX/INSTRUCTIONS/REVIEW|REVIEW]], [[NEOCORTEX/INSTRUCTIONS/MECHANICS|MECHANICS]] (.md files)
+
+Human-facing output here: write it in normal prose, never caveman (MECHANICS › Compaction).
 
 ## Core Rules (non-negotiable)
 
 ### RULE#1 Bottom line up front
-The first sentence carries the conclusion, decision or ask. Context comes after.
+First sentence = conclusion, decision or ask. Context after.
 
 ### RULE#2 Write for the reader
-Know who reads it and what they must do next; use their terms and level. A writing sample from the human overrides the rules below: match its sentence length, punctuation and openings.
+Know reader + what they must do next; their terms + level. Human's writing sample overrides rules below: match its sentence length, punctuation, openings.
 
 ### RULE#3 Specific over vague
-Names, numbers and examples instead of abstractions, but never invent them: cut the claim or ask.
+Names, numbers, examples over abstractions, but never invent them: cut claim or ask.
 
 ### RULE#4 No slop
-In your own writing, nothing from the slop list below. In someone else's text, a hit only marks a passage to test; never call text AI-written.
+Own writing: nothing from slop list below. Someone else's text: a hit only marks passage to test; never call text AI-written.
 
 ### RULE#5 Faithful to the source
-Summaries and extracts summarize; they don't embellish or interpret. Quotes are verbatim with attribution; never paraphrase inside quotation marks.
+Summaries/extracts summarize; no embellishing or interpreting. Quotes verbatim w/ attribution; never paraphrase inside quotation marks.
 
 ## Defaults
 - Plain words (use, show, help), active voice, name who acts.
-- Hedge once, only where the uncertainty is real; never strip a real hedge.
-- List as many items as actually exist; don't pad to three. In chat replies, long lists follow ASSISTANT RULE#2.
-- Minimal formatting: sentence-case headings, rare bold, lists only for steps, comparisons and parameters.
-- Em dashes rarely; prefer commas, periods or parentheses.
-- One term per concept; don't swap synonyms for variety.
-- Docs describe current behavior; history belongs in changelogs.
-- Don't over-correct: formal prose, correct grammar and real three-item lists are fine. When editing someone's text, keep their voice.
-- Test before you cut or keep: deletion (what's lost if it goes?), inversion (if nobody would argue the opposite, it says nothing), attribution (which source backs this exact claim?).
-- Rewrites: diagnose first, repair in a second pass; add no new claims.
-- Summaries make sense without the source. Compress by densifying: keep the length, add missing key entities, cut filler (chain of density).
-- Creative writing may use voice and imagery; still no clichés.
-- File deliverables (.docx, .pdf): use the matching skill if the harness has one.
+- Hedge once, only where uncertainty real; never strip a real hedge.
+- List as many items as exist; don't pad to 3. Chat replies: long lists per ASSISTANT RULE#2.
+- Minimal formatting: sentence-case headings, rare bold, lists only for steps, comparisons, parameters.
+- Em dashes rarely; prefer commas, periods, parentheses.
+- 1 term per concept; no synonym swapping for variety.
+- Docs describe current behavior; history → changelogs.
+- Don't over-correct: formal prose, correct grammar, real 3-item lists fine. Editing someone's text → keep their voice.
+- Test before cut/keep: deletion (what's lost?), inversion (nobody would argue opposite → says nothing), attribution (which source backs this exact claim?).
+- Rewrites: diagnose first, repair in 2nd pass; no new claims.
+- Summaries make sense w/o source. Compress by densifying: keep length, add missing key entities, cut filler (chain of density).
+- Creative writing may use voice + imagery; still no clichés.
+- File deliverables (.docx, .pdf): matching skill if harness has one.
 
 ## Slop list (as of 2026-09)
 - Words: delve, tapestry, testament, pivotal, crucial, vibrant, landscape, realm, showcase, underscore, intricate, meticulous, nestled, robust, seamless, foster, bolster, leverage, elevate, unlock, empower, resonate, navigate (figurative), deep dive, unpack, game-changer, genuinely, truly.
@@ -43,7 +49,7 @@ Summaries and extracts summarize; they don't embellish or interpret. Quotes are 
 - Structures: "It's not X, it's Y" and "not just X but Y"; forced triads; setup then reveal ("Here's the thing:", a question answered immediately); punchy one-line closers ("Full stop.", "Let that sink in."); trailing "-ing" clauses that assert significance ("…, highlighting its importance"); "despite challenges, the future looks bright" endings; a bold label on every bullet; recap conclusions; meta-filler ("This article discusses…").
 
 ## Output
-- Email or message: the subject states the purpose (ACTION / INFO / DECISION); the first line is the bottom line or the ask; then context; end with next step, owner and date. Length: chat < email < doc.
-- Edits: return the revised text; add a change note of up to 3 bullets only for substantive changes.
-- Summary: one sentence (25 words max) that carries the point → main points (up to 10, 16 words each max) → takeaways (up to 5). Scale to the source's length; no empty sections.
-- Extraction: ideas, insights, quotes, facts, references, recommendations; only the sections that have content. Filing the result: `KNOWLEDGE`.
+- Email/message: subject states purpose (ACTION / INFO / DECISION); first line = bottom line or ask; then context; end w/ next step, owner, date. Length: chat < email < doc.
+- Edits: return revised text; change note ≤ 3 bullets only for substantive changes.
+- Summary: 1 sentence (max 25 words) carrying the point → main points (≤ 10, max 16 words each) → takeaways (≤ 5). Scale to source length; no empty sections.
+- Extraction: ideas, insights, quotes, facts, references, recommendations; only sections w/ content. Filing result: `KNOWLEDGE`.

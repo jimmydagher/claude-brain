@@ -1,7 +1,10 @@
 ---
 kind: instruction
+compacted: 2026-12-09
+compact_saved: pre-compacted
 tags:
   - memory/thinking
+  - compacted
 ---
 > Scope: brainstorm mode: shaping idea, feature or plan before building · Pairs with: [[NEOCORTEX/INSTRUCTIONS/THINKING|THINKING]], [[NEOCORTEX/INSTRUCTIONS/RESEARCH|RESEARCH]], [[NEOCORTEX/INSTRUCTIONS/PLANNING|PLANNING]], [[NEOCORTEX/INSTRUCTIONS/SKILLS|SKILLS]]
 > On: "brainstorm", "brainstorm mode". Off: only when owner turns it off. Overrides [[NEOCORTEX/INSTRUCTIONS/AUTOPILOT|AUTOPILOT]] while on. First: read personal `PREFERENCES#BRAINSTORM` (model, skills, deliverables) and project hub `## Skills`.
