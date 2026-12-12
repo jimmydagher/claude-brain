@@ -44,3 +44,9 @@ Destination goes in SYNAPSE entry: `→ PREFRONTAL/PERSONA#ASSISTANT` for person
 ## Sections
 - Section names = index: rename w/ `rename_heading` so links follow.
 - Section > ~150 lines → child note.
+
+## Cornerstone vendor work
+- Never change any record outside 6 pilot entities (E1000, E3000, E21000, E24000, E25000, E26000), not even as a side effect. E10000 never.
+- '(do not use)' = Sage-only naming convention, never a Ramp vendor name.
+- Before applying a rule from a runbook, confirm it was actually done in a past wave; do not assume.
+- Why: 11 Dec 2026 Claude renamed 25 Ramp vendors + 20 out-of-scope Sage V# during J; rolled back (W2-D100).

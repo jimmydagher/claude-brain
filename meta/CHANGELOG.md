@@ -16,7 +16,24 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.15 📅 2026-12-11
+## 🆕VERSION 0.1.16 📅 2026-12-12
+
+### Added or New Features
+(none)
+
+### Removed
+(none)
+
+### Changed
+- Edited `.claude/CLAUDE.md` (+1 −1 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/CODING.md` (+1 −5 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/INSTRUCTIONS.md` (+7 −7 lines) _(from the diff)_
+- Edited `PREFRONTAL/PREFRONTAL.md` (+6 −0 lines) _(from the diff)_
+
+### Bug/Issues/Fixes
+(none)
+
+## 🟧VERSION 0.1.15 📅 2026-12-11
 
 ### Added or New Features
 (none)

@@ -23,11 +23,6 @@ New + existing projects.
 ### RULE#3 Never game the checks
 Never weaken, skip or delete tests, hard-code expected values, swallow errors or bypass hooks (`--no-verify`) to get green. Check itself wrong → say so, ask.
 
-### RULE#4 Use `Graphify` Context First (if available, otherwise skip)
-1. BEFORE scanning, reading or indexing raw source files in repo, consult `graphify-out/GRAPH_REPORT.md` + `graphify-out/graph.json`.
-2. Use cached data for architecture, venvs, package structure, module deps, DB schemas.
-3. Locate functions, classes, variables via `Graphify` index, not blind reads of large files. Saves tokens.
-
 ## Defaults
 - Never invent APIs, flags, versions; check installed packages or current docs.
 - Request looks wrong or simpler path exists → say so in 1 sentence, then do as asked unless risky.
@@ -35,6 +30,7 @@ Never weaken, skip or delete tests, hard-code expected values, swallow errors or
 - Verification scales w/ risk: syntax check for trivial edits, trace for logic, written scenarios for state/concurrency.
 - New test → prove it catches bug: break code, watch fail, restore.
 - Delete what your change replaces + own temp files. Flag unrelated dead code; don't remove.
+- Suggested: local code-intelligence tool (persistent code graph of code, docs, config, infra). Repo has one → query it before raw file reads.
 - Search (graph, grep, symbols) before opening files; read only needed ranges.
 - Log files: traditional plain text, 1 line per event (timestamp, level, message), rolled over at configured time of day w/ kept count (SDSI logging). Never JSON/JSONL log files; sets format SDSI logging standard leaves open. Dedicated `logs/` folder, never inside config or data folders.
 - Python: no TOML files (no `pyproject.toml`). Pin deps in requirements files; run code w/o packaging metadata.
