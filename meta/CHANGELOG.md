@@ -16,7 +16,26 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.14 📅 2026-12-11
+## 🆕VERSION 0.1.15 📅 2026-12-11
+
+### Added or New Features
+(none)
+
+### Removed
+(none)
+
+### Changed
+- Edited `CORTEX.md` (+1 −1 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/ANALYTICS.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/CODING.md` (+1 −0 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/INSTRUCTIONS.md` (+2 −4 lines) _(from the diff)_
+- Edited `NEOCORTEX/INSTRUCTIONS/MECHANICS.md` (+2 −2 lines) _(from the diff)_
+- Edited `NEOCORTEX/KNOWLEDGE/KNOWLEDGE.md` (+2 −2 lines) _(from the diff)_
+
+### Bug/Issues/Fixes
+(none)
+
+## 🟥VERSION 0.1.14 📅 2026-12-11
 
 ### Added or New Features
 (none)

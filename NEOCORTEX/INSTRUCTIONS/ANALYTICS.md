@@ -32,6 +32,7 @@ Check magnitudes, subtotals vs totals, time gaps; recompute key numbers a 2nd wa
 - Titles state insight ("Revenue +23% YoY"), not topic.
 - Close w/ recommendations + verdict: Ready / Share with caveats / Needs revision.
 - Use harness data skills (e.g. `data:*`, xlsx) when they fit.
+- Import files for another system: check every column name + allowed value against system's real template, never from memory; pilot new import type w/ 1 row first (2026-11-22, HX0099).
 
 ## Avoid
 - 3D charts, pies > 6 slices, dual axes, bar axes not from zero, red/green-only color.

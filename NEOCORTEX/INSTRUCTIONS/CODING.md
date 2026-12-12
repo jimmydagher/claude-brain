@@ -38,6 +38,7 @@ Never weaken, skip or delete tests, hard-code expected values, swallow errors or
 - Search (graph, grep, symbols) before opening files; read only needed ranges.
 - Log files: traditional plain text, 1 line per event (timestamp, level, message), rolled over at configured time of day w/ kept count (SDSI logging). Never JSON/JSONL log files; sets format SDSI logging standard leaves open. Dedicated `logs/` folder, never inside config or data folders.
 - Python: no TOML files (no `pyproject.toml`). Pin deps in requirements files; run code w/o packaging metadata.
+- "Done-done" / production-ready check → read `NEOCORTEX/KNOWLEDGE/SOFTWARE/DONE-DONE`; judge every item vs repo w/ evidence: 🟢 met, 🔴 not met, ❓ only owner knows.
 - Pipelines: no GitHub Actions or other GitHub-hosted features; build, test, deploy via owner's own pipelines.
 
 ## Avoid

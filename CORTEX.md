@@ -23,7 +23,7 @@ Only if human asked to use `cortex`; else ignore section:
 
   * `Cortex brain: connected to **<brain>**`, + second line `The brain **currently holds no memories**` when `cortex_load` says "no memories yet"
   * `Cortex brain: can't connect` (MCP connection or memory folder unreachable)
-* After: reply using area files opens w/ them: `Using the **CODING** node` or `Using the **CODING | SECURITY** nodes` (`INSTRUCTIONS › Routing Rules`, rule 3). No area file → no line.
+* Each task: call `route(task)`, open w/ line it returns. Reply w/o `Using the …` line = routing skipped; human may say "route this".
 
 ## Conflicts
 

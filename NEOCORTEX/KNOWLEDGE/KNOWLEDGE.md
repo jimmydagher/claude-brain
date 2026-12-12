@@ -36,8 +36,8 @@ Note names unique across brain (within project, for project notes). New fact abo
 - Write for Claude: lists + tables, absolute dates, no transcripts, caveman style (`MECHANICS` › Compaction); link long material, don't paste.
 - Link first mention of every person, system, vendor. Every note: link in + link out, none dead.
 - File names: none of `" * : < > ? / \ | # %`, no leading/trailing space, no trailing period.
-- Folders shallow: max 1 level of topic folders. Each topic folder has index named like folder listing every note in it. Rules → INSTRUCTIONS; project facts → project hub.
-- Every note links up to this guide or its topic folder index.
+- Every note sits in a category: topic folder `NEOCORTEX/KNOWLEDGE/<CATEGORY>/`, name 1 word (2 w/ dash only when needed), broad enough to grow (FINANCE, not RETIREMENT). Max 1 folder level. Each category has index named like folder (`FINANCE/FINANCE.md`) listing every note in it + linking up here. No fitting category → create one w/ its index, say so in 1 line. Rules → INSTRUCTIONS; project facts → project hub.
+- Every note links up to its category index.
 - Ingesting a source: summary note (format: `WRITING`), file it, link related notes.
 - Promotion: project ends → reusable parts here w/ "share"; hub keeps 1-line pointer.
 - Lint on request w/ "check the brain": contradictions, stale claims, orphans, missing links.

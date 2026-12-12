@@ -26,8 +26,8 @@ Re-read CORTEX, index, area files in use when: human says "reload the brain", to
 Note tagged `compacted`: every add or rewrite uses caveman style ([[#Compaction]]). Never add full-prose lines to it.
 
 ## Session
-- Order: CORTEX, index, persona + prefs `## Always`/`## Now` (one `cortex_load`); then area files as tasks need + persona/prefs `## <AREA>` section; then project notes (list, then hub `## Now`). Knowledge only by search, when stored note may answer. SYNAPSE only when capturing, reviewing, committing; ENGRAM only by search.
-- Per-task announcements per [[NEOCORTEX/INSTRUCTIONS/INSTRUCTIONS#Routing Rules|INSTRUCTIONS › Routing Rules]] (rule 3) (`Using the **CODING | SECURITY** nodes`); status line once per session, never again.
+- Order: CORTEX, index, persona + prefs `## Always`/`## Now` (one `cortex_load`); then `route(task)` per task (area files + `## <AREA>` sections + named project hub `## Now`); then project notes (list, then hub `## Now`). Knowledge only by search, when stored note may answer. SYNAPSE only when capturing, reviewing, committing; ENGRAM only by search.
+- Per-task line comes from `route` ([[NEOCORTEX/INSTRUCTIONS/INSTRUCTIONS#Routing Rules|INSTRUCTIONS › Routing Rules]]) (`Using the **CODING | SECURITY** nodes`); status line once per session, never again.
 - Always-on setups import CORTEX in CLAUDE.md (`@path`): loads at start, prompt-cached, survives compaction. Already in context that way → skip read in RULE#1.
 
 ## Compaction
