@@ -16,7 +16,26 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.16 📅 2026-12-12
+## 🆕VERSION 0.1.17 📅 2026-12-13
+
+### Added or New Features
+(none)
+
+### Removed
+- Removed `.obsidian/app.json` _(from the diff)_
+- Removed `.obsidian/appearance.json` _(from the diff)_
+- Removed `.obsidian/community-plugins.json` _(from the diff)_
+- Removed `.obsidian/core-plugins.json` _(from the diff)_
+- Removed `.obsidian/graph.json` _(from the diff)_
+- Removed `scripts/check_brain.py` _(from the diff)_
+
+### Changed
+(none)
+
+### Bug/Issues/Fixes
+(none)
+
+## 🟨VERSION 0.1.16 📅 2026-12-12
 
 ### Added or New Features
 (none)
