@@ -111,6 +111,16 @@ Your harness needs to know where the vault lives. Pick one:
 - Say "check the brain" for a read-only audit, and "wrap up" to refresh a project's `## Now`.
 - Say "reload the brain" after editing brain files mid-session.
 
+## Refresh from Cortex
+
+When the brain lives in Cortex with encryption on, this repo is refreshed from an export, not from the NAS share:
+
+1. Cortex › Brains › your brain › **Export** (leave Full brain off). The zip lands in Downloads.
+2. `py -3.14 scripts/python/import_export.py <zip> --dry-run` to see what changes, then the same without `--dry-run`.
+3. `git diff`, then commit and push. Delete the zip.
+
+The script (standard library only) copies only the files `.gitignore` lets through from `CORTEX.md`, `NEOCORTEX/`, `PREFRONTAL/` and `HIPPOCAMPUS/`, and deletes tracked guides the brain no longer has. Personal notes, knowledge, project hubs and SYNAPSE/ENGRAM are never written to disk; `--prune-ignored` also deletes any older clear copies of them still in those folders. Its tests: `py -3.14 -m unittest scripts/test_import_export.py`.
+
 ## Checks
 
 `scripts/check_brain.py` (Python, standard library only) runs the deterministic checks: dead links, ambiguous bare-name links, tracked notes linking to untracked ones (personal notes, knowledge notes, project hubs), hard wraps, em dashes, chatbot residue, missing tags, SYNAPSE IDs, plus slop-list hits, repeated lines, links that leave the tree and orphan notes as warnings. `.claude/settings.json` runs it after every file Claude Code writes in this vault; delete that file to turn the hook off. The checker's own tests run with `python -m unittest discover -s scripts -p "test_*.py"`.

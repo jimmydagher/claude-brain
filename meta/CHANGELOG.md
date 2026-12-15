@@ -16,7 +16,21 @@ All notable changes, newest first. See `VERSION` for the current release.
 ### Bug/Issues/Fixes
 (none)
 
-## 🆕VERSION 0.1.17 📅 2026-12-13
+## 🆕VERSION 0.1.18 📅 2026-12-14
+
+### Added or New Features
+- `scripts/python/import_export.py` refreshes the repo's guides from a Cortex brain export zip (encrypted brains can't be copied from the NAS share); README › Refresh from Cortex.
+
+### Removed
+(none)
+
+### Changed
+(none)
+
+### Bug/Issues/Fixes
+(none)
+
+## 🟩VERSION 0.1.17 📅 2026-12-13
 
 ### Added or New Features
 (none)
